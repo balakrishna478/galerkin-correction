@@ -1,0 +1,6 @@
+gradient, relative FD error 1.8401757895732962e-09
+step without N, relative error 1.0214770660513091e-15
+rank of G_X, first/second derivative (k=3, size 27): 12 12
+cd: l>=s-1 in 93 of 400 ; with s>=10: 1 of 189
+markov 0 l>=s-1 in 109 of 180
+markov 100 l>=s-1 in 0 of 180

@@ -1,0 +1,5 @@
+0.4 medians X1 pow2, X1 fine, GN pow2, GN fine ['7.41', '2.91', '3.46', '1.79'] X1 fine beats GN fine 0
+0.2 medians X1 pow2, X1 fine, GN pow2, GN fine ['4.2', '2.45', '1.95', '1.84'] X1 fine beats GN fine 0
+0.1 medians X1 pow2, X1 fine, GN pow2, GN fine ['1.68', '0.49', '0.749', '0.444'] X1 fine beats GN fine 0
+0.05 medians X1 pow2, X1 fine, GN pow2, GN fine ['0.273', '0.0315', '0.0559', '0.03'] X1 fine beats GN fine 0
+0.025 medians X1 pow2, X1 fine, GN pow2, GN fine ['0.00553', '0.000899', '0.00151', '0.00085'] X1 fine beats GN fine 7

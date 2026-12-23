@@ -1,0 +1,73 @@
+cd all: n 400 useful 134 | predicted&useful 132 false alarm 22 missed 2 right-no 244 | tau only: tp 132 fa 22 | rho only fa 194 miss 0 | rank corr p-gain 0.994  p-possible 0.984 rho-gain 0.679
+   tau0/true excess quantiles 0,10,50,90,100: [ 0.166  0.542  1.035  2.44  13.591] within factor 2: 0.768 gain>rho violations 0
+cd s>=10: n 189 useful 38 | predicted&useful 38 false alarm 7 missed 0 right-no 144 | tau only: tp 38 fa 7 | rho only fa 129 miss 0 | rank corr p-gain 0.997  p-possible 0.976 rho-gain 0.663
+   tau0/true excess quantiles 0,10,50,90,100: [0.166 0.442 0.999 1.298 2.73 ] within factor 2: 0.841 gain>rho violations 0
+cd s>=100: n 64 useful 5 | predicted&useful 5 false alarm 2 missed 0 right-no 57 | tau only: tp 5 fa 2 | rho only fa 56 miss 0 | rank corr p-gain 0.997  p-possible 0.937 rho-gain 0.412
+   tau0/true excess quantiles 0,10,50,90,100: [0.166 0.25  0.787 1.067 1.527] within factor 2: 0.703 gain>rho violations 0
+cd s<10: n 211 useful 96 | predicted&useful 94 false alarm 15 missed 2 right-no 100 | tau only: tp 94 fa 15 | rho only fa 65 miss 0 | rank corr p-gain 0.987  p-possible 0.983 rho-gain 0.938
+   tau0/true excess quantiles 0,10,50,90,100: [ 0.269  0.739  1.108  3.55  13.591] within factor 2: 0.701 gain>rho violations 0
+mk 0: n 180 useful 42 | predicted&useful 40 false alarm 28 missed 2 right-no 110 | tau only: tp 40 fa 29 | rho only fa 77 miss 0 | rank corr p-gain 0.966  p-possible 0.970 rho-gain 0.830
+   tau0/true excess quantiles 0,10,50,90,100: [ 0.172  0.696  1.17   3.183 61.17 ] within factor 2: 0.759 gain>rho violations 0
+mk 10: n 180 useful 20 | predicted&useful 20 false alarm 7 missed 0 right-no 153 | tau only: tp 20 fa 7 | rho only fa 99 miss 0 | rank corr p-gain 0.995  p-possible 0.980 rho-gain 0.794
+   tau0/true excess quantiles 0,10,50,90,100: [ 0.044  0.919  1.019  1.489 15.238] within factor 2: 0.897 gain>rho violations 0
+mk 100: n 180 useful 6 | predicted&useful 5 false alarm 2 missed 1 right-no 172 | tau only: tp 5 fa 2 | rho only fa 113 miss 0 | rank corr p-gain 1.000  p-possible 0.997 rho-gain 0.773
+   tau0/true excess quantiles 0,10,50,90,100: [0.064 0.985 1.001 1.033 2.527] within factor 2: 0.966 gain>rho violations 0
+mk 1000: n 180 useful 0 | predicted&useful 0 false alarm 2 missed 0 right-no 178 | tau only: tp 0 fa 2 | rho only fa 119 miss 0 | rank corr p-gain 1.000  p-possible 1.000 rho-gain 0.771
+   tau0/true excess quantiles 0,10,50,90,100: [0.062 0.998 1.    1.004 1.037] within factor 2: 0.976 gain>rho violations 0
+jit 0.4: n 20 useful 20 | predicted&useful 20 false alarm 0 missed 0 right-no 0 | tau only: tp 20 fa 0 | rho only fa 0 miss 0 | rank corr p-gain 0.719  p-possible 0.671 rho-gain 0.719
+   tau0/true excess quantiles 0,10,50,90,100: [2.935 2.992 3.452 3.96  4.265] within factor 2: 0.0 gain>rho violations 0
+jit 0.2: n 20 useful 20 | predicted&useful 20 false alarm 0 missed 0 right-no 0 | tau only: tp 20 fa 0 | rho only fa 0 miss 0 | rank corr p-gain 0.687  p-possible 0.820 rho-gain 0.122
+   tau0/true excess quantiles 0,10,50,90,100: [2.141 2.168 2.352 2.614 2.659] within factor 2: 0.0 gain>rho violations 0
+jit 0.1: n 20 useful 20 | predicted&useful 20 false alarm 0 missed 0 right-no 0 | tau only: tp 20 fa 0 | rho only fa 0 miss 0 | rank corr p-gain 1.000  p-possible 1.000 rho-gain 0.257
+   tau0/true excess quantiles 0,10,50,90,100: [1.417 1.449 1.511 1.582 1.618] within factor 2: 1.0 gain>rho violations 0
+jit 0.05: n 20 useful 0 | predicted&useful 0 false alarm 1 missed 0 right-no 19 | tau only: tp 0 fa 1 | rho only fa 20 miss 0 | rank corr p-gain 1.000  p-possible 1.000 rho-gain 0.173
+   tau0/true excess quantiles 0,10,50,90,100: [1.124 1.135 1.154 1.174 1.189] within factor 2: 1.0 gain>rho violations 0
+jit 0.025: n 20 useful 0 | predicted&useful 0 false alarm 0 missed 0 right-no 20 | tau only: tp 0 fa 0 | rho only fa 20 miss 0 | rank corr p-gain 1.000  p-possible 1.000 rho-gain 0.143
+   tau0/true excess quantiles 0,10,50,90,100: [1.033 1.036 1.042 1.047 1.051] within factor 2: 1.0 gain>rho violations 0
+--- line search
+cd s>=10 & exc>=10% armijo 54 median [26.2722  7.7378  5.9157  4.3297  3.6037  2.5396  1.6002  1.2293] max [143.734  40.329  32.106  26.757  22.939  12.779   9.557   8.878] full first step 23 mono True
+cd s>=10 & exc>=10% best 54 median [26.2722  7.7178  5.878   4.6104  3.6684  2.6912  1.3646  0.7606] max [143.734  40.329  32.106  26.757  24.593  21.451  14.864   6.914] full first step 16 mono True
+cd all armijo 400 median [6.1701 1.5172 0.8345 0.5832 0.322  0.1532 0.0737 0.0491] max [631.65  160.526 114.397 101.299  90.785  73.407  45.874  33.404] full first step 256 mono True
+cd all best 400 median [6.1701 1.448  0.7772 0.5574 0.3235 0.1404 0.0759 0.0459] max [631.65  124.187 114.397 101.299  90.785  73.254  22.483  20.925] full first step 231 mono True
+mk orig armijo 180 median [5.0663e+00 1.2328e+00 5.1146e-01 2.5849e-01 1.0070e-01 1.8871e-02
+ 2.0389e-03 3.3436e-04] max [1191.836   37.69    24.899   18.762   15.513   10.795    8.811    7.908] full first step 87 mono True
+mk orig best 180 median [5.0663e+00 1.1779e+00 4.8288e-01 2.5876e-01 9.9007e-02 1.7105e-02
+ 1.5585e-03 2.6997e-04] max [1191.836   36.617   24.899   19.137   16.213   10.628    8.365    7.485] full first step 71 mono True
+mk10 armijo 180 median [1.1124e+00 2.3178e-02 1.9703e-03 3.0266e-04 4.6433e-06 9.5012e-10
+ 3.4972e-12 3.4972e-12] max [590.83  116.674 107.415 102.099  82.484  50.907  32.053  21.493] full first step 146 mono True
+mk10 best 180 median [1.1124e+00 2.3178e-02 1.8605e-03 2.5660e-04 3.5679e-06 5.1940e-10
+ 3.5971e-12 3.5971e-12] max [590.83   65.203  59.464  56.005  51.268  33.854  26.521  22.298] full first step 140 mono True
+mk100 armijo 180 median [1.0897e-01 2.3767e-05 2.8047e-08 4.8717e-11 8.1046e-13 5.7732e-13
+ 5.7732e-13 5.7732e-13] max [185.174  83.092  79.613  76.589  71.434  61.292  36.872  25.642] full first step 168 mono True
+mk100 best 180 median [1.0897e-01 2.3767e-05 2.8047e-08 4.8717e-11 8.1046e-13 5.7732e-13
+ 5.7732e-13 5.7732e-13] max [185.174  83.092  79.613  76.589  71.434  61.292  35.786  29.902] full first step 167 mono True
+jit 0.4 armijo 20 median [9.6096e+01 7.4084e+00 4.8126e+00 2.8775e+00 6.1781e-01 2.3428e-02
+ 1.5998e-03 4.9427e-04] max [1.132e+02 1.431e+01 1.025e+01 7.871e+00 2.871e+00 2.422e-01 5.924e-02
+ 4.298e-02] full first step 0 mono True
+jit 0.4 best 20 median [9.6096e+01 7.4084e+00 4.6788e+00 1.2560e+00 3.6197e-01 5.2518e-02
+ 2.8234e-02 2.1048e-02] max [1.132e+02 9.292e+00 5.555e+00 3.953e+00 1.707e+00 3.446e-01 5.975e-02
+ 5.045e-02] full first step 0 mono True
+jit 0.2 armijo 20 median [6.2057e+01 4.1988e+00 2.2898e+00 1.4376e+00 3.3671e-01 3.3385e-03
+ 2.2195e-04 1.7229e-05] max [7.422e+01 9.037e+00 5.196e+00 3.389e+00 1.604e+00 2.865e-02 1.061e-03
+ 2.419e-04] full first step 0 mono True
+jit 0.2 best 20 median [6.2057e+01 4.1988e+00 2.2898e+00 1.3875e+00 3.4132e-01 3.4340e-03
+ 1.9973e-04 2.2580e-05] max [7.422e+01 9.037e+00 5.196e+00 3.389e+00 1.604e+00 4.908e-02 1.061e-03
+ 2.419e-04] full first step 0 mono True
+jit 0.1 armijo 20 median [2.5155e+01 1.6807e+00 3.2742e-01 9.8243e-02 7.8120e-03 6.3841e-04
+ 2.5438e-05 8.6809e-07] max [3.023e+01 6.049e+00 3.429e+00 1.390e+00 1.136e-01 1.441e-03 5.952e-05
+ 4.197e-06] full first step 3 mono True
+jit 0.1 best 20 median [2.5155e+01 1.6807e+00 3.0556e-01 9.1915e-02 4.1447e-03 5.4437e-04
+ 1.8375e-05 9.0324e-07] max [3.023e+01 1.812e+00 3.282e-01 1.024e-01 7.923e-03 1.114e-03 6.851e-05
+ 4.900e-06] full first step 0 mono True
+jit 0.05 armijo 20 median [7.8191e+00 2.7349e-01 5.2107e-02 2.5366e-03 9.0462e-05 1.2263e-07
+ 2.7645e-12 2.7645e-12] max [9.515e+00 4.941e-01 7.170e-02 7.553e-03 1.715e-04 1.970e-07 7.594e-12
+ 7.594e-12] full first step 20 mono True
+jit 0.05 best 20 median [7.8191e+00 2.7349e-01 3.9109e-02 1.5065e-03 6.7358e-05 9.8397e-08
+ 3.4195e-12 3.4195e-12] max [9.515e+00 4.941e-01 7.170e-02 2.623e-03 8.271e-05 1.970e-07 6.861e-12
+ 6.861e-12] full first step 20 mono True
+jit 0.025 armijo 20 median [2.1334e+00 5.5324e-03 1.1223e-04 3.8849e-06 6.3897e-09 8.7708e-13
+ 8.7708e-13 8.7708e-13] max [2.603e+00 1.007e-02 3.130e-04 1.545e-05 5.891e-08 3.886e-12 3.886e-12
+ 3.886e-12] full first step 20 mono True
+jit 0.025 best 20 median [2.1334e+00 5.5324e-03 1.1223e-04 3.8849e-06 6.3897e-09 8.7708e-13
+ 8.7708e-13 8.7708e-13] max [2.603e+00 1.007e-02 3.130e-04 1.545e-05 5.891e-08 3.886e-12 3.886e-12
+ 3.886e-12] full first step 20 mono True

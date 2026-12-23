@@ -1,0 +1,26 @@
+400 cases; s>=10: 189 ; and excess>=10%: 54 ; and one full step removes 80%: 4
+1 0.01 0.0 var local k 1 s 144.1 spread 1 S 4.2 J0/floor 6.04 | J0 10.13 one 0.93 two 0.54 ones 0.93 right 6.95 GN 0.54 GNfull 0.54 loc 0.00 pcap -98.07
+1 0.01 1.0 const sines k 1 s 35.6 spread 1 S 6.6 J0/floor 3.62 | J0 14.00 one 1.56 two 3.11 ones 1.56 right 8.13 GN 0.09 GNfull 0.09 loc 0.00 pcap -90.20
+1 0.01 0.0 const sines k 1 s 56.5 spread 1 S 11.3 J0/floor 7.26 | J0 23.99 one 3.59 two 32.58 ones 1.92 right 12.65 GN 0.09 GNfull 0.09 loc 0.00 pcap -89.77
+1 0.01 1.0 const sines k 2 s 18.5 spread 36 S 5.4 J0/floor 4.93 | J0 47.19 one 7.66 two 5.07 ones 7.66 right 33.35 GN 7.77 GNfull 7.77 loc 0.00 pcap -60.09
+1 0.03 1.0 const sines k 2 s 19.3 spread 37 S 3.6 J0/floor 4.26 | J0 36.55 one 7.92 two 11.86 ones 7.92 right 25.34 GN 9.13 GNfull 9.13 loc 0.00 pcap -69.01
+1 0.03 1.0 const sines k 1 s 36.8 spread 1 S 4.7 J0/floor 3.51 | J0 12.02 one 2.62 two 716.91 ones 1.31 right 6.48 GN 0.41 GNfull 0.41 loc 0.00 pcap -91.89
+1 0.01 1.0 const local k 1 s 162.8 spread 1 S 6.2 J0/floor 5.00 | J0 14.48 one 3.20 two 64.59 ones 1.71 right 11.77 GN 0.60 GNfull 0.60 loc 0.00 pcap -98.48
+1 0.01 0.0 const local k 3 s 150.6 spread 29534 S 12.7 J0/floor 19.26 | J0 18.09 one 4.57 two 4.16 ones 4.57 right 17.11 GN 4.35 GNfull 4.35 loc 0.00 pcap -99.41
+1 0.03 0.0 const sines k 1 s 57.7 spread 1 S 7.9 J0/floor 6.94 | J0 20.78 one 5.98 two 818.51 ones 1.43 right 10.69 GN 0.41 GNfull 0.41 loc 0.00 pcap -91.81
+1 0.01 0.0 var local k 2 s 90.1 spread 144 S 3.5 J0/floor 9.60 | J0 11.79 one 3.40 two 3.16 ones 3.40 right 7.30 GN 3.28 GNfull 3.28 loc 0.00 pcap -99.43
+1 0.01 0.0 const sines k 2 s 20.1 spread 56 S 8.4 J0/floor 10.31 | J0 109.08 one 35.55 two 231.05 ones 7.50 right 81.60 GN 11.16 GNfull 11.16 loc 0.00 pcap -42.25
+1 0.01 0.0 var wide k 2 s 21.3 spread 8 S 5.0 J0/floor 9.18 | J0 13.05 one 4.34 two 600.05 ones 1.54 right 8.33 GN 1.17 GNfull 1.17 loc 0.00 pcap -95.54
+1 0.01 1.0 const wide k 6 s 52.2 spread 5045902 S 5.4 J0/floor 10.40 | J0 29.42 one 10.01 two 72.17 ones 10.01 right 23.41 GN 7.54 GNfull 7.54 loc 0.00 pcap -98.62
+1 0.01 0.0 const local k 1 s 278.5 spread 1 S 13.9 J0/floor 9.93 | J0 26.21 one 9.34 two 887.16 ones 1.68 right 22.72 GN 0.77 GNfull 0.77 loc 0.00 pcap -98.40
+1 0.01 0.0 const local k 2 s 106.0 spread 279 S 5.4 J0/floor 13.37 | J0 29.04 one 10.56 two 10.02 ones 10.56 right 26.09 GN 10.91 GNfull 10.91 loc 0.00 pcap -98.77
+1 0.1 1.0 const wide k 3 s 24.0 spread 376 S 1.8 J0/floor 2.47 | J0 11.14 one 4.29 two 2804.78 ones 4.29 right 2.86 GN 3.25 GNfull 3.25 loc 0.00 pcap -98.37
+1 0.01 1.0 const local k 2 s 101.5 spread 163 S 3.2 J0/floor 6.75 | J0 12.56 one 4.87 two 4.74 ones 4.87 right 9.16 GN 4.96 GNfull 4.96 loc 0.00 pcap -99.00
+1 0.01 1.0 const wide k 4 s 38.2 spread 3590 S 5.8 J0/floor 9.42 | J0 38.98 one 15.77 two 1717.78 ones 11.42 right 32.08 GN 9.03 GNfull 9.03 loc 0.00 pcap -95.93
+1 0.03 1.0 const local k 1 s 170.6 spread 1 S 4.3 J0/floor 4.31 | J0 10.74 one 4.70 two 2827.22 ones 1.84 right 8.44 GN 1.95 GNfull 1.95 loc 0.00 pcap -98.81
+1 0.1 1.0 const sines k 2 s 24.5 spread 46 S 1.7 J0/floor 2.69 | J0 16.98 one 7.81 two 2745.15 ones 7.81 right 6.29 GN 6.61 GNfull 6.61 loc 0.00 pcap -83.39
+1 0.1 0.0 const local k 2 s 168.4 spread 395 S 2.8 J0/floor 3.91 | J0 10.69 one 5.00 two 4.05 ones 5.00 right 8.02 GN 5.05 GNfull 5.05 loc 0.00 pcap -99.10
+1 0.03 0.0 const local k 3 s 165.2 spread 33170 S 7.9 J0/floor 13.89 | J0 11.60 one 5.43 two 4.81 ones 5.43 right 10.90 GN 5.45 GNfull 5.45 loc 0.00 pcap -99.56
+1 0.03 1.0 const wide k 4 s 41.1 spread 4384 S 3.6 J0/floor 5.61 | J0 22.30 one 10.86 two 3093.41 ones 9.82 right 16.31 GN 8.25 GNfull 8.25 loc 0.00 pcap -97.30
+1 0.01 0.0 const local k 4 s 209.6 spread 4446470 S 6.3 J0/floor 20.28 | J0 15.78 one 7.96 two 7.77 ones 7.96 right 14.55 GN 8.04 GNfull 8.04 loc 0.00 pcap -99.23
+1 0.01 0.0 const local k 6 s 324.9 spread 173355101791 S 6.7 J0/floor 24.59 | J0 11.46 one 6.40 two 6.24 ones 6.40 right 10.09 GN 6.43 GNfull 6.43 loc 0.00 pcap -99.63

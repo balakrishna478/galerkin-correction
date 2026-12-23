@@ -1,0 +1,38 @@
+max unconverged 1.962013431734403e-18
+iteration: max over seeds of s^(2j+1)*relative excess, j=0..3
+1e+02 l1/s=1e+00 ['16', '5.11e+04', '1.37e+08', '5e+11']
+1e+02 l1/s=1e+03 ['3.87', '406', '8.02e+04', '2.97e+07']
+1e+02 l1/s=1e+06 ['3.87', '406', '7.88e+04', '2.91e+07']
+1e+03 l1/s=1e+00 ['20.5', '1.09e+05', '1.09e+09', '1.06e+13']
+1e+03 l1/s=1e+03 ['3.95', '458', '1.04e+05', '4.33e+07']
+1e+03 l1/s=1e+06 ['3.95', '457', '1.02e+05', '4.24e+07']
+1e+04 l1/s=1e+00 ['21.2', '1.19e+05', '1.3e+09', '1.42e+13']
+1e+04 l1/s=1e+03 ['3.96', '464', '1.06e+05', '4.49e+07']
+1e+04 l1/s=1e+06 ['3.96', '463', '1.04e+05', '4.39e+07']
+1e+06 l1/s=1e+00 ['21.3', '1.2e+05', '1.32e+09', '1.46e+13']
+1e+06 l1/s=1e+03 ['3.96', '464', '1.06e+05', '4.51e+07']
+1e+06 l1/s=1e+06 ['3.96', '464', '1.05e+05', '4.41e+07']
+noise: max over seeds and noise of  excess/(s^-3+dv^2+da^2/s),  e/(dv+da/sqrt s),  frozen/(s^-3+dv+da)
+1e+02 1e+00 4.71e+05 11.1 9.23e+03 | min refit excess 1.6e-05
+1e+02 1e+03 4.62e+03 9.11 87.4 | min refit excess 2.7e-06
+1e+02 1e+06 4.62e+03 9.11 87.3 | min refit excess 2.7e-06
+1e+03 1e+00 1.14e+06 11.1 19.8 | min refit excess 1.7e-08
+1e+03 1e+03 5.33e+03 9.11 3.13 | min refit excess 3.0e-09
+1e+03 1e+06 5.33e+03 9.11 3.13 | min refit excess 3.0e-09
+1e+04 1e+00 1.01e+06 11.1 3.15 | min refit excess 1.8e-11
+1e+04 1e+03 3.99e+03 9.11 3.14 | min refit excess 3.3e-12
+1e+04 1e+06 3.98e+03 9.11 3.14 | min refit excess 3.3e-12
+1e+06 1e+00 165 11.1 3.14 | min refit excess 9.5e-16
+1e+06 1e+03 89.4 9.11 3.13 | min refit excess 4.1e-16
+1e+06 1e+06 89.3 9.11 3.13 | min refit excess 4.1e-16
+noise orders: seed 0, s=1e6, ratio 1e3
+  dA 5e-02 dV 0e+00 refit 2.086e-07 frozen -2.176e-01 e 4.38e-04
+  dA 5e-03 dV 0e+00 refit 2.234e-09 frozen -2.249e-02 e 4.54e-05
+  dA 5e-04 dV 0e+00 refit 2.204e-11 frozen -2.257e-03 e 4.56e-06
+  dA 5e-05 dV 0e+00 refit 1.785e-13 frozen -2.258e-04 e 4.56e-07
+  dA 0e+00 dV 1e-01 refit 5.521e-03 frozen 3.134e-01 e 4.44e-02
+  dA 0e+00 dV 1e-02 refit 5.521e-05 frozen 2.895e-02 e 4.44e-03
+  dA 0e+00 dV 1e-03 refit 5.521e-07 frozen 2.871e-03 e 4.44e-04
+  dA 0e+00 dV 1e-04 refit 5.520e-09 frozen 2.869e-04 e 4.44e-05
+  dA 5e-03 dV 1e-02 refit 5.537e-05 frozen 6.369e-03 e 4.45e-03
+  dA 5e-04 dV 1e-03 refit 5.536e-07 frozen 6.135e-04 e 4.45e-04

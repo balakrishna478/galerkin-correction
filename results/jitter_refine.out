@@ -1,0 +1,4 @@
+200 const 1 0.1 | s 334 [299,346] S 16.7 J0/fl 10.30 | J0 25 one 12.1 two 3.77e+03 ones 1.65 right 21.8 GN 1.56 GNfull 1.56 pcap -98.7 | worst one 18.5 ones 1.73 min J0 22.7 wins GN 1 right 4 / 4
+200 var 1 0.1 | s 169 [149,177] S 4.3 J0/fl 6.35 | J0 10.9 one 1.62 two 1.21 ones 1.62 right 7.93 GN 1.2 GNfull 1.2 pcap -98.4 | worst one 2.17 ones 2.17 min J0 9.28 wins GN 0 right 4 / 4
+400 const 1 0.1 | s 334 [299,346] S 18.5 J0/fl 10.30 | J0 25 one 22.3 two 3.93e+03 ones 1.98 right 22.2 GN 3.98 GNfull 3.98 pcap -98.7 | worst one 34 ones 2.29 min J0 22.7 wins GN 4 right 4 / 4
+400 var 1 0.1 | s 169 [149,177] S 4.3 J0/fl 6.35 | J0 11.1 one 1.8 two 1.31 ones 1.8 right 8.11 GN 1.38 GNfull 1.38 pcap -98.4 | worst one 2.36 ones 2.36 min J0 9.46 wins GN 0 right 4 / 4
