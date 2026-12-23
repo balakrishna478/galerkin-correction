@@ -58,6 +58,20 @@ Every combination of the lists below. Homogeneous Dirichlet conditions, central 
 ## When the bound l says little
 Proposition 1 gives bounded iterates if l < s - 1. This fails in 93 of the 400 convection-diffusion problems, but in only 1 of the 189 with s >= 10. It fails in 109 of the 180 Markov problems at their original spectra and in none at s = 100.
 
+## Temporal-difference letter: what produces what
+| Item | Script | Stored output |
+|---|---|---|
+| Figure 1 | `fignoise.py`, then `figures.py` | `fignoise.json` |
+| Figure 2 | `figures.py` | none |
+| Table 1, true prediction error, one more feature | `ranks.py` | `ranks.json` |
+| Share of the loss from the split pair | `pairstats.py` | `pairstats.out` |
+| Screen of 1080 problems | `screen.py`, print with `show.py` | `screen.pkl` |
+| 400 random eight-state chains | `randomchains.py` | `randomchains.out` |
+| Table 2, large gaps | `envs2.py` | `envs2.json`, `envs2.out` |
+| Table 3 | `predict.py`, then `predstats.py` | `predict.json`, `predict.out` |
+| Timings at 5000 states | `cost2.py` | `cost2.json` |
+| Finer grids | `gngrid.py` | `gngrid.out` |
+
 ## Further experiments on temporal-difference features
 `screen.py` (1080 problems), `confirm.py`, `stress.py`, `ranks.py`, `pairstats.py`, `cost2.py` (timings, uses `cost.py`) study renewal chains and other Markov chains at moderate s. Print the stored results with `python summarize.py results/confirm.pkl` or `python show.py results/screen.pkl`. The `.pkl` files are Python pickles: open them only from a source you trust.
 

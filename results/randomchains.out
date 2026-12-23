@@ -1,0 +1,5 @@
+alpha 0.1 gamma 0.9: correction beats GN in 75 of 100
+alpha 0.1 gamma 0.99: correction beats GN in 56 of 100
+alpha 1 gamma 0.9: correction beats GN in 25 of 100
+alpha 1 gamma 0.99: correction beats GN in 15 of 100
+total 171 of 400
