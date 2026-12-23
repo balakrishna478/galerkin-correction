@@ -59,3 +59,6 @@ Proposition 1 gives bounded iterates if l < s - 1. This fails in 93 of the 400 c
 
 ## Further experiments on temporal-difference features
 `screen.py` (1080 problems), `confirm.py`, `stress.py`, `ranks.py`, `pairstats.py`, `cost2.py` (timings, uses `cost.py`) study renewal chains and other Markov chains at moderate s. Print the stored results with `python summarize.py results/confirm.pkl` or `python show.py results/screen.pkl`. The `.pkl` files are Python pickles: open them only from a source you trust.
+
+## License
+MIT, see `LICENSE`.
