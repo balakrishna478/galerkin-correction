@@ -15,6 +15,7 @@ Python 3.13 with the packages in `requirements.txt` (used: numpy 2.5.3, scipy 1.
 | Iteration without a line search | `iterate.py` | `iterate.out` |
 | Fine line search, X1 against Gauss-Newton | `finesearch.py` | `finesearch.out` |
 | Mesh refinement | `gngrid.py` (needs `jitter.py refine`) | `gngrid.out`, `jitter_refine.out` |
+| Several corrections on finer meshes | `meshsteps.py` | `meshsteps.out` |
 | 180 Markov chain problems | `envs2.py` (chains in `problems.py`) | `envs2.json`, `envs2.out` |
 | Table 1, right; repeated steps | `predict.py`, then `predstats.py` | `predict.json`, `predict.out` |
 | Estimate tau, full-step acceptance, Proposition 1 | `estim.py` | `estim.out` |
