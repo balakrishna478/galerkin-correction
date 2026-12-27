@@ -1,0 +1,8 @@
+400 problems, s >= 10 in 189 ; PCA at least 10% above the best loss found in 54 of these
+all s >= 10 | median excess %: PCA 2.9 Right 1.5 GN 0.4 correction 0.6
+PCA excess >= 10% | median excess %: PCA 26.3 Right 17.1 GN 7.8 correction 7.7
+among the 54 : dimension 1 in 54 ; full step without line search raises the loss in 21 ; PCA with k+1 features below the best k-feature loss found in 54
+grid 100 gap s of the four problems: 325.0 299.2 342.9 346.1
+grid 200 gap s of the four problems: 325.0 299.3 343.0 346.1
+grid 400 gap s of the four problems: 325.0 299.3 343.0 346.1
+grid 800 gap s of the four problems: 325.0 299.3 343.0 346.1
