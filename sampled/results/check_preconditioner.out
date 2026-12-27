@@ -1,0 +1,5 @@
+cases 40 max spectral-bound violation -9.942748513402933e-08 max direction-bound violation -0.0024983035208689555
+s 1.01 largest generalized eigenvalue 3.7265564468170447 largest direction relative error 0.3350595270832729
+s 10.0 largest generalized eigenvalue 1.2753822011285214 largest direction relative error 0.0816928316405082
+s 100.0 largest generalized eigenvalue 1.0275382201128527 largest direction relative error 0.009877930739737206
+s 1000.0 largest generalized eigenvalue 1.002753822011285 largest direction relative error 0.001009382588709463

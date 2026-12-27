@@ -1,6 +1,6 @@
 # Correcting truncated singular subspaces for nonsymmetric Galerkin projection
 
-Code, parameters and results for the letter by Balakrishna Reddy D and Ajin George Joseph. The code was written with Claude Opus 5.6 (Anthropic).
+Code, parameters and results for the letter by Balakrishna Reddy D and Ajin George Joseph. The code was written with Claude Opus 5.6 (Anthropic), except `benchmark.py`, `pendulum.py` and `check_preconditioner.py` in `sampled/`, which were written with ChatGPT (OpenAI).
 
 ## Running
 Python 3.13 with the packages in `requirements.txt` (used: numpy 2.5.3, scipy 1.18.1, mpmath 1.3.0, matplotlib 3.11.2). Run every script from this folder. Scripts read from and write to `results/`. Each script for the letter takes under a minute on four cores. Set `OPENBLAS_NUM_THREADS=1`.
@@ -71,6 +71,12 @@ Proposition 1 gives bounded iterates if l < s - 1. This fails in 93 of the 400 c
 | Table 3 | `predict.py`, then `predstats.py` | `predict.json`, `predict.out` |
 | Timings at 5000 states | `cost2.py` | `cost2.json` |
 | Finer grids | `gngrid.py` | `gngrid.out` |
+| Sampled data, Table A.2 of the supplement | `sampled/extend.py`, then `sampled/table.py` | `sampled/results/` |
+| Bound on the distance to Gauss-Newton | `sampled/check_preconditioner.py` | `sampled/results/check_preconditioner.out` |
+
+### Sampled data (`sampled/`)
+Run these scripts from the `sampled/` folder. `benchmark.py` holds the grids, the estimated model and the solvers. `pendulum.py` holds the pendulum and its features. `extend.py` runs both studies with all baselines on the same paths and seeds, in under a minute on four cores. All seeds are fixed in the code.
+In the CSV files `pca`, `right`, `corr`, `gn1`, `gn`, `plus` (PCA with one more feature) and `full` (no reduction) are squared errors of the fitted prediction. Columns ending in `_est` are losses on the estimated model, which the step search uses. `s` is the eigenvalue ratio of the estimated values. The `test` mode of `benchmark.py` needs an earlier script that is not included.
 
 ## Further experiments on temporal-difference features
 `screen.py` (1080 problems), `confirm.py`, `stress.py`, `ranks.py`, `pairstats.py`, `cost2.py` (timings, uses `cost.py`) study renewal chains and other Markov chains at moderate s. Print the stored results with `python summarize.py results/confirm.pkl` or `python show.py results/screen.pkl`. The `.pkl` files are Python pickles: open them only from a source you trust.

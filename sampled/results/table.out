@@ -1,0 +1,7 @@
+grid 16384 cases 864 median s 1.19 right 5.84 gn 6.25 correction 5.92 pca+1 14.10 over right 0.08 [-0.01, 0.17] below PCA 860
+grid 65536 cases 864 median s 1.20 right 6.08 gn 6.16 correction 6.22 pca+1 16.36 over right 0.15 [0.10, 0.20] below PCA 864
+grid 262144 cases 864 median s 1.19 right 6.30 gn 6.29 correction 6.44 pca+1 17.49 over right 0.17 [0.12, 0.21] below PCA 864
+grid success rule met in 6 of 2592
+pendulum 16384 cases 36 median s 1.53 right 5.56 gn 7.15 correction 7.06 pca+1 27.72 over right 1.62 [1.12, 2.12] below PCA 36
+pendulum 65536 cases 36 median s 1.54 right 7.01 gn 8.50 correction 8.58 pca+1 31.33 over right 1.72 [1.23, 2.21] below PCA 36
+pendulum success rule met in 0 of 72
