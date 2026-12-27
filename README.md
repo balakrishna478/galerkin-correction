@@ -73,6 +73,8 @@ Proposition 1 gives bounded iterates if l < s - 1. This fails in 93 of the 400 c
 | Finer grids | `gngrid.py` | `gngrid.out` |
 | Convection-diffusion problems with s >= 10 | `cd.py`, then `cdstats.py` | `cd.json`, `cdstats.out` |
 | Table 4, one trajectory of the renewal chain | `renewaldata.py` | `renewaldata.json`, `renewaldata.out` |
+| Fitted loss against true error for dictionary features | `dictionary.py` | `dictionary.json`, `dictionary.out` |
+| Reference losses from more starts, 400 three-state chains | `multistart.py`, then `multistats.py` | `multistart.json`, `multistats.out` |
 | Proposition B.1 of the supplement, Proposition 6(b) | `weightcheck.py` | `weightcheck.out` |
 | Several corrections on finer grids | `meshsteps.py` | `meshsteps.out` |
 | Sampled data, Table A.2 of the supplement | `sampled/extend.py`, then `sampled/table.py` | `sampled/results/` |

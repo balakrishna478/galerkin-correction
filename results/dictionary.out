@@ -1,0 +1,13 @@
+renewal chain, medians over 50 task sets. Excess % over the best k-feature loss: dictionary target | state-space error; share of the state-space error of PCA that no choice of k features can change
+2 PCA 82.99 | Right 6.13 | GN 2.75 | Both 1.88 | STATE PCA 82.98 | Right 6.13 | GN 2.75 | Both 1.88 | distance |V_F-F'V|^2 and |V-FF'V|^2 as % of best loss 0.000584 0.000248 | state error higher than PCA in 0 | correction beats GN 38 state 38 | cut of error vs PCA 44.3
+3 PCA 9.90 | Right 2.36 | GN 0.10 | Both 0.06 | STATE PCA 9.90 | Right 2.37 | GN 0.11 | Both 0.07 | distance |V_F-F'V|^2 and |V-FF'V|^2 as % of best loss 0.00557 0.00238 | state error higher than PCA in 0 | correction beats GN 37 state 37 | cut of error vs PCA 9.0
+4 PCA 150.88 | Right 22.36 | GN 7.65 | Both 2.29 | STATE PCA 150.90 | Right 22.38 | GN 7.66 | Both 2.30 | distance |V_F-F'V|^2 and |V-FF'V|^2 as % of best loss 0.0097 0.00413 | state error higher than PCA in 0 | correction beats GN 50 state 50 | cut of error vs PCA 59.4
+5 PCA 10.96 | Right 3.76 | GN 0.08 | Both 0.06 | STATE PCA 11.02 | Right 3.85 | GN 0.18 | Both 0.17 | distance |V_F-F'V|^2 and |V-FF'V|^2 as % of best loss 0.112 0.0472 | state error higher than PCA in 0 | correction beats GN 40 state 40 | cut of error vs PCA 9.8
+6 PCA 174.48 | Right 33.57 | GN 6.49 | Both 2.93 | STATE PCA 174.61 | Right 33.78 | GN 6.74 | Both 3.18 | distance |V_F-F'V|^2 and |V-FF'V|^2 as % of best loss 0.257 0.109 | state error higher than PCA in 0 | correction beats GN 50 state 50 | cut of error vs PCA 62.5
+7 PCA 11.34 | Right 3.62 | GN 0.07 | Both 0.03 | STATE PCA 14.58 | Right 7.02 | GN 3.75 | Both 3.71 | distance |V_F-F'V|^2 and |V-FF'V|^2 as % of best loss 3.95 1.67 | state error higher than PCA in 0 | correction beats GN 48 state 49 | cut of error vs PCA 9.4
+8 PCA 148.27 | Right 35.84 | GN 6.63 | Both 4.42 | STATE PCA 151.88 | Right 44.04 | GN 16.59 | Both 14.45 | distance |V_F-F'V|^2 and |V-FF'V|^2 as % of best loss 11.5 4.89 | state error higher than PCA in 0 | correction beats GN 50 state 50 | cut of error vs PCA 53.3
+screen with features 540 | 5% below PCA: 297, state 247 | also 2% below right and GN: 19, state 18 | state error above PCA by >0.1%: 1, by >1%: 1, >5%: 0, max 2.4%
+
+real	1m13.298s
+user	4m45.607s
+sys	0m0.417s
