@@ -75,6 +75,8 @@ Proposition 1 gives bounded iterates if l < s - 1. This fails in 93 of the 400 c
 | Table 4, one trajectory of the renewal chain | `renewaldata.py` | `renewaldata.json`, `renewaldata.out` |
 | Fitted loss against true error for dictionary features | `dictionary.py` | `dictionary.json`, `dictionary.out` |
 | Reference losses from more starts, 400 three-state chains | `multistart.py`, then `multistats.py` | `multistart.json`, `multistats.out` |
+| First-order loss for valid transition matrices, Theorem 5 with a line search | `markovcheck.py` | `markovcheck.out` |
+| Spread behind Table 4, fixed scalings behind Table 2, screen without the GN condition | `spread.py` | `spread.out` |
 | Proposition B.1 of the supplement, Proposition 6(b) | `weightcheck.py` | `weightcheck.out` |
 | Several corrections on finer grids | `meshsteps.py` | `meshsteps.out` |
 | Sampled data, Table A.2 of the supplement | `sampled/extend.py`, then `sampled/table.py` | `sampled/results/` |
