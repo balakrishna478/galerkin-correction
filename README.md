@@ -1,12 +1,14 @@
-# Correcting truncated singular subspaces for nonsymmetric Galerkin projection
+# Correcting value principal component features for temporal-difference prediction
 
-Code, parameters and results for the letter by Balakrishna Reddy D and Ajin George Joseph. The code was written with Claude Opus 5.6 (Anthropic), except `benchmark.py`, `pendulum.py` and `check_preconditioner.py` in `sampled/`, which were written with ChatGPT (OpenAI).
+Code, parameters and results for the letter by Balakrishna Reddy D and Ajin George Joseph. The code was written with Claude Opus 5.6 (Anthropic), except `randomchains.py` and, in `sampled/`, `benchmark.py`, `pendulum.py` and `check_preconditioner.py`, which were written with ChatGPT (OpenAI).
 
 ## Running
 Python 3.13 with the packages in `requirements.txt` (used: numpy 2.5.3, scipy 1.18.1, mpmath 1.3.0, matplotlib 3.11.2). Run every script from this folder. Scripts read from and write to `results/`. Each script for the letter takes under a minute on four cores. Set `OPENBLAS_NUM_THREADS=1`.
 
 ## What produces what
-| Item in the letter | Script | Stored output |
+The numbering in this first table is that of an earlier version of the letter, "Correcting truncated singular subspaces for nonsymmetric Galerkin projection". The table for the current letter is further below.
+
+| Item in the earlier letter | Script | Stored output |
 |---|---|---|
 | Figure 1 | `fignoise.py`, then `figures.py` | `fignoise.json` |
 | Rates on random 6 x 6 problems | `rates.py` (Markov), `rates_general.py` (large skew part) | `rates.out`, `rates_general.out` |
@@ -77,9 +79,10 @@ Proposition 1 gives bounded iterates if l < s - 1. This fails in 93 of the 400 c
 | Reference losses from more starts, 400 three-state chains | `multistart.py`, then `multistats.py` | `multistart.json`, `multistats.out` |
 | First-order loss for valid transition matrices, Theorem 5 with a line search | `markovcheck.py` | `markovcheck.out` |
 | Spread behind Table 4, fixed scalings behind Table 2, screen without the GN condition | `spread.py` | `spread.out` |
+| The 50 screened problems with s >= 10 at their original spectrum | `naturalgaps.py` | `naturalgaps.json`, `naturalgaps.out` |
 | Proposition B.1 of the supplement, Proposition 6(b) | `weightcheck.py` | `weightcheck.out` |
 | Several corrections on finer grids | `meshsteps.py` | `meshsteps.out` |
-| Sampled data, Table A.2 of the supplement | `sampled/extend.py`, then `sampled/table.py` | `sampled/results/` |
+| Sampled data, Table A.6 of the supplement | `sampled/extend.py`, then `sampled/table.py` | `sampled/results/` |
 | Bound on the distance to Gauss-Newton | `sampled/check_preconditioner.py` | `sampled/results/check_preconditioner.out` |
 
 ### Sampled data (`sampled/`)

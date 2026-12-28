@@ -1,0 +1,33 @@
+1080 problems; s quantiles 10,50,90%: [1.12 1.84 5.72] max 44.2 ; s>=10: 50 , tabular only: 21 of 540
+max reproduction error 0.0 ; references lowered by >.1% against the stored screen: 0 ; bound violated: 0
+all: 50 | s 10.3-44.2 | median excess: PCA 8.26 0.76 2.45 0.42 (PCA, correction, right, GN) | PCA >=5% 32 >=10% 17 max 48.7 | useful 14 found 14 false 11 | tau/excess median 1.44 range 0.87-9.19 within 2x 45 | ell<.1J0 8
+tabular: 21 | s 10.3-33.1 | median excess: PCA 7.03 0.77 2.28 0.61 (PCA, correction, right, GN) | PCA >=5% 12 >=10% 7 max 48.7 | useful 5 found 5 false 4 | tau/excess median 1.44 range 0.87-9.19 within 2x 18 | ell<.1J0 5
+dictionary: 29 | s 10.4-44.2 | median excess: PCA 8.39 0.72 2.82 0.37 (PCA, correction, right, GN) | PCA >=5% 20 >=10% 10 max 46.8 | useful 9 found 9 false 7 | tau/excess median 1.45 range 0.93-2.79 within 2x 27 | ell<.1J0 3
+not cyclic: 41 | s 10.3-44.2 | median excess: PCA 6.99 0.72 2.14 0.38 (PCA, correction, right, GN) | PCA >=5% 23 >=10% 11 max 24.1 | useful 8 found 8 false 11 | tau/excess median 1.52 range 0.87-9.19 within 2x 36 | ell<.1J0 8
+  gridbias: 6 | s 10.9-18.6 | median excess: PCA 1.39 0.12 0.07 0.12 (PCA, correction, right, GN) | PCA >=5% 1 >=10% 1 max 24.1 | useful 1 found 1 false 0 | tau/excess median 1.24 range 1.03-2.71 within 2x 5 | ell<.1J0 5
+  gridstrong: 8 | s 12.8-18.9 | median excess: PCA 8.85 0.90 4.67 0.61 (PCA, correction, right, GN) | PCA >=5% 6 >=10% 3 max 14.5 | useful 3 found 3 false 3 | tau/excess median 1.35 range 0.90-1.52 within 2x 8 | ell<.1J0 0
+  pend: 13 | s 11.5-44.2 | median excess: PCA 7.62 0.70 1.67 0.80 (PCA, correction, right, GN) | PCA >=5% 8 >=10% 6 max 18.2 | useful 4 found 4 false 3 | tau/excess median 1.90 range 1.58-9.19 within 2x 12 | ell<.1J0 3
+  pendfast: 5 | s 10.3-14.8 | median excess: PCA 8.77 2.07 2.82 0.44 (PCA, correction, right, GN) | PCA >=5% 5 >=10% 1 max 10.1 | useful 0 found 0 false 5 | tau/excess median 2.78 range 1.87-2.82 within 2x 2 | ell<.1J0 0
+  cyclereset: 9 | s 11.1-12.4 | median excess: PCA 31.38 2.76 9.88 1.66 (PCA, correction, right, GN) | PCA >=5% 9 >=10% 6 max 48.7 | useful 6 found 6 false 0 | tau/excess median 1.27 range 1.04-1.64 within 2x 9 | ell<.1J0 0
+  river: 9 | s 16.6-20.7 | median excess: PCA 2.87 0.02 0.89 0.07 (PCA, correction, right, GN) | PCA >=5% 3 >=10% 0 max 8.8 | useful 0 found 0 false 0 | tau/excess median 0.98 range 0.87-0.99 within 2x 9 | ell<.1J0 0
+distinct chain/gamma/k/task: 21
+dictionary: true error lowered by median 2.2%, min -2.4%
+correction 2% below right 21 below GN 21
+('cyclereset', 0.99, 8, 'wbumps', None) s 11.1 pca 48.7 corr 7.1 right 20.5 gn 5.83 ratio 1.42 leak 0.821 top 0.358
+('cyclereset', 0.99, 8, 'wbumps', 'rbf') s 11.1 pca 46.8 corr 5.74 right 17.1 gn 4.47 ratio 1.46 leak 0.821 top 0.358
+('cyclereset', 0.99, 8, 'wbumps', 'fourier') s 12.4 pca 40.3 corr 2.45 right 9.88 gn 1.66 ratio 1.64 leak 0.793 top 0.346
+('cyclereset', 0.97, 8, 'wbumps', None) s 11.2 pca 32.8 corr 3.81 right 12 gn 3.88 ratio 1.22 leak 0.773 top 0.415
+('cyclereset', 0.97, 8, 'wbumps', 'rbf') s 11.2 pca 31.4 corr 2.76 right 10.4 gn 2.83 ratio 1.27 leak 0.773 top 0.415
+('cyclereset', 0.97, 8, 'wbumps', 'fourier') s 12.3 pca 27.9 corr 2.87 right 4.64 gn 1.04 ratio 1.42 leak 0.743 top 0.404
+('gridbias', 0.99, 2, 'goals', None) s 12.4 pca 24.1 corr 3.99 right 4.62 gn 5.92 ratio 2.71 leak 0.315 top 0.926
+('pend', 0.99, 2, 'wbumps', 'fourier') s 44.2 pca 18.2 corr 1.7 right 7.25 gn 1.17 ratio 1.82 leak 0.229 top 0.989
+('pend', 0.99, 2, 'wbumps', 'rbf') s 33.7 pca 15.9 corr 1.78 right 6.58 gn 1.53 ratio 1.87 leak 0.224 top 0.991
+('pend', 0.99, 2, 'wbumps', None) s 33.1 pca 15.5 corr 1.83 right 5.99 gn 1.56 ratio 1.88 leak 0.222 top 0.992
+('gridstrong', 0.99, 2, 'wbumps', None) s 18.8 pca 14.5 corr 0.887 right 8.43 gn 0.686 ratio 1.52 leak 0.317 top 0.782
+('gridstrong', 0.99, 2, 'wbumps', 'rbf') s 18.7 pca 14.4 corr 0.911 right 8.48 gn 0.609 ratio 1.52 leak 0.319 top 0.782
+('gridstrong', 0.99, 2, 'wbumps', 'fourier') s 18.9 pca 13.8 corr 1.12 right 6.83 gn 0.607 ratio 1.45 leak 0.326 top 0.783
+('pend', 0.97, 2, 'wbumps', 'fourier') s 20.7 pca 13.4 corr 0.896 right 4.87 gn 0.84 ratio 1.58 leak 0.211 top 0.999
+('pend', 0.97, 2, 'wbumps', 'rbf') s 16.7 pca 11.4 corr 0.716 right 4.01 gn 0.799 ratio 1.59 leak 0.181 top 0.999
+('pend', 0.97, 2, 'wbumps', None) s 16.5 pca 11.2 corr 0.703 right 3.88 gn 0.798 ratio 1.6 leak 0.179 top 0.999
+('pendfast', 0.99, 2, 'wbumps', None) s 14.4 pca 10.1 corr 2.29 right 3.89 gn 0.78 ratio 2.82 leak 0.137 top 0.666
+('pendfast', 0.99, 2, 'wbumps', 'rbf') s 14.4 pca 10 corr 2.31 right 3.77 gn 0.749 ratio 2.78 leak 0.136 top 0.66

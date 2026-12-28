@@ -18,9 +18,9 @@ print('cycle limits: PCA*s',cur['0'][-1]*S[-1],9/320,'grad*s',cur['g'][-1]*S[-1]
 def fig1(w,h,name):
     fig,ax=plt.subplots(1,2,figsize=(w,h),constrained_layout=True)
     for k,c,l,m in(('0',C[0],'uncorrected','o'),('g',C[1],'best gradient step','s'),('1',C[2],'one correction','^'),('2',C[3],'two corrections','D')): ax[0].loglog(S,cur[k],color=c,marker=m,ms=3,label=l)
-    ax[0].set_ylim(1e-46 if w>4 else 1e-56,10);ax[0].set_yticks([1,1e-10,1e-20,1e-30]);ax[0].set_xlabel(r'cutoff ratio $s$');ax[0].set_ylabel('excess loss');ax[0].legend(frameon=False,fontsize=7,loc='lower left',handlelength=1.8,borderaxespad=0,labelspacing=.25);ax[0].set_title('(a) three-state cycle',fontsize=8)
+    ax[0].set_ylim(1e-46 if w>4 else 1e-56,10);ax[0].set_yticks([1,1e-10,1e-20,1e-30]);ax[0].set_xlabel(r'spectral gap $s$');ax[0].set_ylabel('excess loss');ax[0].legend(frameon=False,fontsize=7,loc='lower left',handlelength=1.8,borderaxespad=0,labelspacing=.25);ax[0].set_title('(a) three-state cycle',fontsize=8)
     Z=json.load(open('results/fignoise.json'));dv=[z[0] for z in Z]
-    ax[1].loglog(dv,[z[2] for z in Z],color=C[1],marker='s',ms=3,label='perturbed coefficients');ax[1].loglog(dv,[z[1] for z in Z],color=C[0],marker='o',ms=3,label='exact coefficients')
+    ax[1].loglog(dv,[z[2] for z in Z],color=C[1],marker='s',ms=3,label='perturbed readout');ax[1].loglog(dv,[z[1] for z in Z],color=C[0],marker='o',ms=3,label='exact readout')
     ax[1].set_xlabel(r'input error $\delta_A=\delta_V$');ax[1].legend(frameon=False,fontsize=7,loc='upper left',handlelength=1.8,borderaxespad=0,labelspacing=.25);ax[1].set_title(r'(b) perturbed inputs, $s=10^4$',fontsize=8);ax[1].set_ylim(1e-14,1e3)
     fig.savefig(name+'.pdf');fig.savefig(name+'.png',dpi=130);plt.close(fig)
 fig1(5.0,1.55,'Figure_1');fig1(3.45,2.15,'Figure_1_narrow')

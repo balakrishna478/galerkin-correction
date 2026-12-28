@@ -1,4 +1,4 @@
-"""Print Table A.2 of the supplement and the counts quoted in the letter from the stored results."""
+"""Print Table A.6 of the supplement and the counts quoted in the letter from the stored results."""
 import pandas as pd
 from scipy import stats
 for name in('grid','pendulum'):
