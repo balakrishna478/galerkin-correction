@@ -80,9 +80,12 @@ Proposition 1 gives bounded iterates if l < s - 1. This fails in 93 of the 400 c
 | First-order loss for valid transition matrices, Theorem 5 with a line search | `markovcheck.py` | `markovcheck.out` |
 | Spread behind Table 4, fixed scalings behind Table 2, screen without the GN condition | `spread.py` | `spread.out` |
 | The 50 screened problems with s >= 10 at their original spectrum | `naturalgaps.py` | `naturalgaps.json`, `naturalgaps.out` |
+| New tasks (Table A.2), readout from a second trajectory (Table A.7) | `transfer.py`, then `transferstats.py` | `transfer.json`, `transfer.out`, `transferstats.out` |
+| Gauss-Newton stopped after a few conjugate gradient steps | `stopgn.py` (needs `cost2.json`) | `stopgn.json`, `stopgn.out` |
+| Estimate tau by conditioning, improvable problems in Table 3, quartiles for the 21 distinct problems, small uniform cycles | `diagnose.py` | `diagnose.out` |
 | Proposition B.1 of the supplement, Proposition 6(b) | `weightcheck.py` | `weightcheck.out` |
 | Several corrections on finer grids | `meshsteps.py` | `meshsteps.out` |
-| Sampled data, Table A.6 of the supplement | `sampled/extend.py`, then `sampled/table.py` | `sampled/results/` |
+| Sampled data, Table A.8 of the supplement | `sampled/extend.py`, then `sampled/table.py` | `sampled/results/` |
 | Bound on the distance to Gauss-Newton | `sampled/check_preconditioner.py` | `sampled/results/check_preconditioner.out` |
 
 ### Sampled data (`sampled/`)

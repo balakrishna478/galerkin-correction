@@ -1,0 +1,14 @@
+(A) true squared error, median change in % against PCA: training tasks | all tasks; then sets in which the correction is worse than PCA on all tasks
+2 corr -44.3 | -46.0 right -41.6 | -45.1 gn -43.9 | -46.3 worse 0
+3 corr -9.0 | -12.4 right -6.8 | -10.2 gn -8.9 | -12.9 worse 4
+4 corr -59.4 | -62.0 right -50.9 | -54.3 gn -57.3 | -59.3 worse 0
+5 corr -9.8 | -12.8 right -6.5 | -9.0 gn -9.7 | -13.3 worse 4
+6 corr -62.5 | -64.0 right -51.3 | -55.4 gn -61.2 | -63.3 worse 0
+7 corr -9.4 | -13.0 right -6.5 | -9.4 gn -9.4 | -12.6 worse 2
+8 corr -53.3 | -61.6 right -41.1 | -51.2 gn -52.5 | -61.2 worse 0
+(B) 21 problems: median change % and quartiles, training corr -5.4 [-9.4,-2.3] right -4.1 [-5.7,-2.2] gn -6.1 [-9.3,-2.3] | all tasks corr -5.4 [-12.1,-1.1] right -4.2 [-6.8,-0.7] gn -6.3 [-12.2,-1.2] | worse than PCA on all tasks 4 max 1.76
+(C) excess % over best loss, medians over 200 runs; loss changes in % of the best loss
+4 100000 features 2.66; fitted same trajectory 5.18, other 5.45 | same minus exact readout: mean 3.605 sd 3.861; other: mean 3.793 sd 3.930 | beats PCA: training 200, all tasks 200 of 200; median change on all tasks -60.6%
+4 1000000 features 2.27; fitted same trajectory 2.63, other 2.64 | same minus exact readout: mean 0.403 sd 0.617; other: mean 0.426 sd 0.622 | beats PCA: training 200, all tasks 200 of 200; median change on all tasks -61.1%
+5 100000 features 3.04; fitted same trajectory 33.33, other 33.69 | same minus exact readout: mean 45.684 sd 46.474; other: mean 45.831 sd 46.529 | beats PCA: training 200, all tasks 195 of 200; median change on all tasks -9.3%
+5 1000000 features 0.36; fitted same trajectory 3.76, other 3.65 | same minus exact readout: mean 4.780 sd 5.110; other: mean 4.822 sd 5.144 | beats PCA: training 200, all tasks 200 of 200; median change on all tasks -11.7%

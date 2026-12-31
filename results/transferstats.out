@@ -1,0 +1,37 @@
+(A) renewal chain, the unseen bumps: number of them, median change in % against PCA, sets of 50 in which the correction is worse, largest rise
+2 unseen 170-175 corr -46.2 right -45.4 gn -46.1 worse 0 max -35.38
+3 unseen 170-175 corr -13.0 right -10.7 gn -13.5 worse 5 max 2.67
+4 unseen 170-175 corr -62.0 right -54.4 gn -59.6 worse 0 max -53.31
+5 unseen 170-175 corr -13.0 right -9.2 gn -13.4 worse 5 max 7.86
+6 unseen 170-175 corr -64.4 right -55.2 gn -63.7 worse 0 max -33.44
+7 unseen 170-175 corr -13.2 right -9.5 gn -12.8 worse 2 max 10.27
+8 unseen 170-175 corr -62.0 right -51.9 gn -61.7 worse 0 max -34.96
+(B) problems by task type
+['gridbias', 0.97, 4, 'goals', None] train -2.15 all 0.00
+['gridbias', 0.99, 2, 'goals', None] train -16.17 all 1.13
+['gridbias', 0.99, 4, 'goals', None] train -2.79 all 0.00
+['gridbias', 0.99, 4, 'wbumps', None] train -0.35 all -0.41
+['gridstrong', 0.97, 2, 'wbumps', None] train -7.35 all -5.40
+['gridstrong', 0.97, 2, 'id', None] train -1.12 all -1.12
+['gridstrong', 0.99, 2, 'wbumps', None] train -11.90 all -9.54
+['gridstrong', 0.99, 2, 'id', None] train -1.71 all -1.71
+['pend', 0.97, 2, 'bumps', None] train -2.26 all -3.43
+['pend', 0.97, 2, 'wbumps', None] train -9.42 all -12.07
+['pend', 0.99, 2, 'goals', None] train -4.93 all 1.76
+['pend', 0.99, 2, 'bumps', None] train -3.85 all -5.37
+['pend', 0.99, 2, 'wbumps', None] train -11.87 all -15.25
+['pendfast', 0.99, 2, 'bumps', None] train -5.36 all -7.74
+['pendfast', 0.99, 2, 'wbumps', None] train -7.05 all -8.04
+['cyclereset', 0.9, 8, 'wbumps', None] train -7.78 all -12.48
+['cyclereset', 0.97, 8, 'wbumps', None] train -21.81 all -35.81
+['cyclereset', 0.99, 8, 'wbumps', None] train -27.99 all -32.53
+['river', 0.9, 8, 'wbumps', None] train -0.30 all -1.70
+['river', 0.97, 8, 'wbumps', None] train -2.81 all -7.07
+['river', 0.99, 8, 'wbumps', None] train -7.37 all -14.90
+with training tasks a proper sample: 21 corr train -5.4 all -5.4 right train -4.1 all -4.2 gn train -6.1 all -6.3 worse 4
+(C) 10 task sets x 20 trajectories: median excess, then median over sets of the SD between trajectories, SD between sets of the set means (points)
+4 100000 features median 2.66 within 0.32 between 0.81; same median 5.18 within 3.06 between 1.50; other median 5.45 within 3.12 between 1.50;
+4 1000000 features median 2.27 within 0.08 between 0.78; same median 2.63 within 0.51 between 0.74; other median 2.64 within 0.57 between 0.74;
+5 100000 features median 3.04 within 1.50 between 0.56; same median 33.33 within 36.19 between 14.80; other median 33.69 within 35.45 between 14.89;
+5 1000000 features median 0.36 within 0.16 between 0.07; same median 3.76 within 4.45 between 1.36; other median 3.65 within 4.44 between 1.37;
+50 natural gaps, best loss at least 10% below PCA: 16, selected 16, false 9; 21 distinct: 6, 6, 3

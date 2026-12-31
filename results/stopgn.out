@@ -1,0 +1,4 @@
+n 1000 k 4 full GN iterations 9.0 | right 0.46 ms 23.4%; corr 0.43 ms 5.8%; gn1 0.74 ms 10.7%; gn2 0.84 ms 11.8%; gn3 0.97 ms 14.6%; gn5 1.20 ms 14.5%; gn10 1.73 ms 14.5%; gn400 1.68 ms 14.5%;
+n 1000 k 6 full GN iterations 8.0 | right 0.57 ms 46.6%; corr 0.57 ms 13.8%; gn1 0.91 ms 20.4%; gn2 1.05 ms 20.2%; gn3 1.20 ms 22.2%; gn5 1.54 ms 22.1%; gn10 1.98 ms 22.1%; gn400 1.99 ms 22.1%;
+n 5000 k 4 full GN iterations 9.0 | right 1.70 ms 27.1%; corr 1.74 ms 6.1%; gn1 3.80 ms 11.1%; gn2 4.60 ms 12.2%; gn3 5.36 ms 15.4%; gn5 7.07 ms 15.2%; gn10 10.44 ms 15.2%; gn400 10.43 ms 15.2%;
+n 5000 k 6 full GN iterations 8.0 | right 2.28 ms 49.8%; corr 2.40 ms 13.8%; gn1 4.46 ms 21.9%; gn2 5.46 ms 21.6%; gn3 6.40 ms 23.8%; gn5 8.38 ms 23.8%; gn10 11.58 ms 23.8%; gn400 11.41 ms 23.8%;
